@@ -6,15 +6,15 @@
 
 > Automated network latency monitoring with webhook alerting and SLA reporting
 
-## 🚀 What This Does
+  What This Does
 
-- 📡 Continuously pings network devices (gateways, DNS, cloud apps)
-- ⚡ Tracks latency against SLA thresholds
-- 🚨 Sends automated alerts to Slack/Discord when failures occur
-- 📊 Generates SLA compliance reports
-- 📝 Maintains comprehensive incident logs
+-  Continuously pings network devices (gateways, DNS, cloud apps)
+-  Tracks latency against SLA thresholds
+-  Sends automated alerts to Slack/Discord when failures occur
+-  Generates SLA compliance reports
+-  Maintains comprehensive incident logs
 
-## 🛠️ Tech Stack
+  Tech Stack
 
 - **Python** 3.8+ – Core logic
 - **ping3** – ICMP ping utility
@@ -23,7 +23,7 @@
 - **pandas** – Data analysis
 - **Slack/Discord Webhooks** – Alerting
 
-## 📊 Architecture
+  Architecture
 
 ┌─────────┐ ┌─────────────┐ ┌──────────────┐
 │ Targets │────▶│ Monitor │────▶│ Webhook │
@@ -68,7 +68,7 @@ python analyzer.py
 
 Sample Alert
 When a failure is detected, you'll receive:
-🚨 Network Alert: Google
+    Network Alert: Google
 IP Address: 8.8.8.8
 Status: TIMEOUT
 Latency: N/A
