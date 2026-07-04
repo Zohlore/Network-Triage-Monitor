@@ -1,0 +1,8 @@
+name,ip_address,type,expected_latency_ms
+Gateway,192.168.1.1,router,5
+Primary DNS,8.8.8.8,dns,30
+Secondary DNS,1.1.1.1,dns,30
+Google,216.58.194.46,cloud,50
+Microsoft,20.70.246.20,cloud,50
+GitHub,140.82.112.3,cloud,50
+Test,10.255.255.255,test,100

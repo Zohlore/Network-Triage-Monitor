@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and reports
+*.log
+ping_results_*.csv
+incidents_*.csv
+sla_report.csv
+
+# IDE settings
+.vscode/
+.idea/

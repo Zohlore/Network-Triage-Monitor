@@ -1,0 +1,10 @@
+{
+    "ping_interval_seconds": 60,
+    "failure_threshold": 3,
+    "latency_warning_ms": 100,
+    "latency_critical_ms": 200,
+    "webhook_enabled": true,
+    "webhook_url": "",
+    "slack_channel": "#network-alerts",
+    "report_interval_minutes": 60
+}
